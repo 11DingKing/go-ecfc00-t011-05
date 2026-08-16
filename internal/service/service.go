@@ -261,6 +261,8 @@ func (s *Service) ProcessTrajectoryQueue() int {
 		}
 		_, err := s.storeTrajectory(batch.TaskID, batch.Points)
 		if err != nil {
+			batch.Attempts++
+			s.trajQueue.Requeue(batch)
 			break
 		}
 		processed++
