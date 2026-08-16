@@ -1,0 +1,7 @@
+{
+  "port": 56713,
+  "data_path": "",
+  "escalation_timeout_minutes": 120,
+  "min_coverage_percent": 80,
+  "worker_interval_seconds": 30
+}
